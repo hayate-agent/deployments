@@ -1,5 +1,5 @@
 {
-  "contentDigest": "5cc7d6f7df9e65041b6983fbfb1606d734a9792acf392af6045ba409c69b5290",
+  "contentDigest": "6159a7b0dcf5dc67674cccf9f5b982e23fa7e6507934dfb0d6ccb5ec51098664",
   "dependencies": {
     "corePR": "https://github.com/hayate-agent/core/pull/20",
     "corePublicCommit": "175e9a615676813b2918318be09cbcc1a8f49c12",
@@ -30,7 +30,7 @@
     {
       "mode": "100644",
       "path": "README.md",
-      "sha256": "3b882b6f6cdcf2e494190cbb4a671a9786d55155293f0a305e3f9471eb05b1ab"
+      "sha256": "7b28c3e14ff257cc0fb71e4abf35429a2f2004a21bcb908b9c795ebd40f167e8"
     },
     {
       "mode": "100644",
@@ -74,7 +74,7 @@
     }
   ],
   "historyPolicy": "fresh root; no source ancestry, private templates or author metadata",
-  "inputSHA": "1d27f451142c7cd9ebfdb9656fcaf4dbfa2866ad",
+  "inputSHA": "04e0391cc62d7ff723ade578c39c123320446c37",
   "schema": 1,
-  "sourceSHA": "4ac57a28369b506e966f46dbaa3444ac5e6753f3"
+  "sourceSHA": "cdd70ed82c67100b1427344f9fcf83ad92f14274"
 }

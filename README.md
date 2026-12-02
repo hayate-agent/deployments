@@ -1,7 +1,7 @@
 # Hayate Agent Deployments
 
 Deployment examples for [Hayate Agent](https://github.com/hayate-agent/core), an
-AI assistant for the terminal and Matrix.
+AI assistant for the terminal, browser, Matrix and optional Slack integration.
 
 Run an assistant with Docker Compose, or use the native foreground launcher.
 The examples include a standard agent profile, an OpenAI-compatible model provider
@@ -105,6 +105,27 @@ agent home and Matrix crypto state across restarts.
 
 See Core's [configuration guide](https://github.com/hayate-agent/core/blob/main/docs/configuration.md)
 and [Matrix encryption guide](https://github.com/hayate-agent/core/blob/main/docs/matrix-e2ee.md).
+
+## Optional Slack, WebUI and browser automation
+
+The examples above provision Core and optional Matrix, not every integration.
+For Slack, install the trusted [Socket Mode gateway](https://github.com/hayate-agent/plugins/blob/main/docs/slack-gateway.md)
+from Plugins on a compatible Core host. It supports DMs, mention-engaged channel
+threads and file/image transfer without a public webhook. Follow its app manifest,
+module-selection and conversation/access-policy instructions. Inject
+`SLACK_APP_TOKEN` and `SLACK_BOT_TOKEN` into the actual agent process through your
+secret/deployment mechanism; these Compose examples do not mount or activate the
+Slack module for you. Do not copy tokens into Git or assume a shell export updates
+a running container.
+
+The [WebUI](https://github.com/hayate-agent/webui) is a separate frontend with
+separately installed authenticated backend plugins. Its PI adapter can connect PI
+hosts while retaining their native runtime and history. Browser automation also
+needs Plugins' [browser-bridge](https://github.com/hayate-agent/plugins/blob/main/browser-bridge/README.md),
+an HTTPS/WSS backend and the paired [Browser Extension](https://github.com/hayate-agent/browser-extension).
+The extension's prerelease ZIPs are manual-install downloads, not signed store
+releases. Installing Core or starting these examples does not activate any of
+these optional services.
 
 ## Operate a persistent service
 
