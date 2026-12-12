@@ -1,9 +1,9 @@
 {
   "contentDigest": "6159a7b0dcf5dc67674cccf9f5b982e23fa7e6507934dfb0d6ccb5ec51098664",
   "dependencies": {
+    "coreMinimumVersion": "0.1.0",
     "corePR": "https://github.com/hayate-agent/core/pull/20",
-    "corePublicCommit": "175e9a615676813b2918318be09cbcc1a8f49c12",
-    "coreState": "Merged public Core tested with the runnable Compose example; offline vendored plugins",
+    "coreState": "Current public Core main (at least coreMinimumVersion) tested with the runnable Compose example; offline vendored plugins",
     "plugins": "bundled audited plugin sources in selected Core snapshot; no independent checkout injected"
   },
   "files": [
@@ -74,7 +74,7 @@
     }
   ],
   "historyPolicy": "fresh root; no source ancestry, private templates or author metadata",
-  "inputSHA": "a713801683118999a3459c5941e7f6d27609292d",
+  "inputSHA": "9d44bc2db6bdd1833d2b18add5cb7f8af9fb1cdf",
   "schema": 1,
-  "sourceSHA": "d120374ce7c0a7d5c3885af73cc73ed879eb3a2b"
+  "sourceSHA": "8e2cd70dbceeec14df42d6894eec66ea79ccdc5f"
 }
