@@ -1,5 +1,5 @@
 {
-  "contentDigest": "6159a7b0dcf5dc67674cccf9f5b982e23fa7e6507934dfb0d6ccb5ec51098664",
+  "contentDigest": "4863418549118802da938ca024c92347edff9cc38e002cc9bddbedb388a6c5a2",
   "dependencies": {
     "coreMinimumVersion": "0.1.0",
     "corePR": "https://github.com/hayate-agent/core/pull/20",
@@ -20,7 +20,7 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "30cb1dbc5758d4828994961a1b50eb9f386bb8c4fb925cd506d43b15ae679436"
+      "sha256": "504f8ab2ae3dc8d98372c7dce3f079c6b605de71590f0867da4695094ac88889"
     },
     {
       "mode": "100644",
@@ -74,7 +74,7 @@
     }
   ],
   "historyPolicy": "fresh root; no source ancestry, private templates or author metadata",
-  "inputSHA": "9d44bc2db6bdd1833d2b18add5cb7f8af9fb1cdf",
+  "inputSHA": "2664a9a193e225be29c339bbcf5ffe766a6f599c",
   "schema": 1,
-  "sourceSHA": "8e2cd70dbceeec14df42d6894eec66ea79ccdc5f"
+  "sourceSHA": "8ee28163fd8aada0040ef887e2f94ec95a834c49"
 }
