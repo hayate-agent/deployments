@@ -76,5 +76,5 @@
   "historyPolicy": "fresh root; no source ancestry, private templates or author metadata",
   "inputSHA": "2664a9a193e225be29c339bbcf5ffe766a6f599c",
   "schema": 1,
-  "sourceSHA": "a7afb06ea58d93cd433dfb1bce9839a04ad7ca3c"
+  "sourceSHA": "7342fb43918d552370a967f28e7a3cd8c7cb6c48"
 }
